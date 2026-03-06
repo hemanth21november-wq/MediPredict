@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        display: ['Space Grotesk', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -46,6 +50,14 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        medical: {
+          teal: "hsl(var(--medical-teal))",
+          "teal-light": "hsl(var(--medical-teal-light))",
+          dark: "hsl(var(--medical-dark))",
+          blue: "hsl(var(--medical-blue))",
+          green: "hsl(var(--medical-green))",
+          amber: "hsl(var(--medical-amber))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
