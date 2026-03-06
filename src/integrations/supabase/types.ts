@@ -14,7 +14,36 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      predictions: {
+        Row: {
+          confidence: number
+          created_at: string
+          description: string | null
+          id: string
+          precautions: string[] | null
+          predicted_disease: string
+          symptoms: string[]
+        }
+        Insert: {
+          confidence: number
+          created_at?: string
+          description?: string | null
+          id?: string
+          precautions?: string[] | null
+          predicted_disease: string
+          symptoms: string[]
+        }
+        Update: {
+          confidence?: number
+          created_at?: string
+          description?: string | null
+          id?: string
+          precautions?: string[] | null
+          predicted_disease?: string
+          symptoms?: string[]
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
