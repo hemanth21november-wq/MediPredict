@@ -1,1 +1,4 @@
 project_id = "kdnmefbcphxdmegnlurr"
+
+[functions.predict-disease]
+verify_jwt = false
